@@ -1,107 +1,55 @@
 
-<!-- NEON CYBERPUNK GITHUB PROFILE -->
+<!-- ═══════════════════════════════════════════════
+     PRAVEEN | FUTURISTIC GITHUB PROFILE
+     NEON CYBERPUNK EDITION
+════════════════════════════════════════════════ -->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050014,30:1111AA,65:7B2CFF,100:00E5FF&height=220&section=header&text=PRAVEEN.EXE&fontSize=55&fontColor=00F5FF&fontAlignY=38&animation=twinkling&desc=CREATIVE%20DEVELOPER%20%7C%20TECH%20ENTHUSIAST&descSize=15&descAlignY=60&descColor=FFFFFF" />
+<img src="https://capsule-render.vercel.app/api?type=venom&height=250&color=0:050816,50:11113D,100:00E5FF&text=PRAVEEN.EXE&fontColor=00F5FF&fontSize=65&fontAlignY=45&animation=fadeIn&stroke=8B5CF6&strokeWidth=1" width="100%" />
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2500&pause=900&color=00F5FF&center=true&vCenter=true&width=650&lines=HELLO%2C+I'M+PRAVEEN+%F0%9F%91%8B;WEB+DEVELOPER+IN+PROGRESS;BUILDING+THE+FUTURE+WITH+CODE;LEARN.+BUILD.+INNOVATE." />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=900&color=00F5FF&center=true&vCenter=true&width=650&lines=CREATIVE+DEVELOPER;WEB+DEVELOPMENT+ENTHUSIAST;CODE.+BUILD.+INNOVATE.+REPEAT.;TURNING+IDEAS+INTO+REALITY." />
 
 <br/><br/>
 
 <a href="https://github.com/lxpraveen">
-<img src="assets/praveen-profile.jpg" width="145" style="border-radius:50%;" alt="Praveen"/>
+<img src="https://img.shields.io/badge/GITHUB-0D1117?style=for-the-badge&logo=github&logoColor=00F5FF"/>
+</a>
+<a href="mailto:kingpraveen6589@gmail.com">
+<img src="https://img.shields.io/badge/EMAIL-0D1117?style=for-the-badge&logo=gmail&logoColor=EA4335"/>
+</a>
+<a href="https://github.com/lxpraveen?tab=repositories">
+<img src="https://img.shields.io/badge/PROJECTS-0D1117?style=for-the-badge&logo=github&logoColor=8B5CF6"/>
 </a>
 
-<br/>
-
-**⚡ WEB DEVELOPER | CREATIVE THINKER | LIFELONG LEARNER**
-
-<code>Turning ideas into digital experiences.</code>
-
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=lxpraveen&label=PROFILE+VIEWS&color=7B2CFF&style=for-the-badge" />
-
 </div>
 
 ---
 
-<div align="center">
-
-# 「 ABOUT ME 」
-
-</div>
-
-Hey! I'm **Praveen Kumar Singh**, a passionate student exploring the world of technology and web development.
-
-I love creating digital experiences, experimenting with new technologies and turning creative ideas into reality.
-
-- 🔮 Exploring Web Development
-- ⚡ Learning modern programming technologies
-- 🤖 Interested in AI and chatbot development
-- 💻 Building projects and improving my skills
-- 🚀 Always curious about what's next
-
----
-
-<div align="center">
-
-# 「 TECH ARSENAL 」
-
-### LANGUAGES
-
-<img src="https://skillicons.dev/icons?i=html,css,js,python,mysql&theme=dark" />
-
-### TOOLS & PLATFORMS
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" />
-
-</div>
-
----
-
-<div align="center">
-
-# 「 FEATURED PROJECTS 」
-
-</div>
+<h2 align="center">◈ THE DEVELOPER BEHIND THE CODE ◈</h2>
 
 <table>
 <tr>
-<td width="50%">
+<td width="60%">
 
-### 🔷 DIPAV
+### Hey, I'm Praveen 👋
 
-Premium saree brand website concept.
+I'm a student passionate about technology, web development and creative digital experiences.
 
-**Tech:** HTML · CSS · JavaScript
+I enjoy experimenting with code, building projects and exploring new technologies.
 
-<a href="https://github.com/lxpraveen/DIPAV-WEBSITE">EXPLORE PROJECT →</a>
-
-</td>
-<td width="50%">
-
-### 🟣 PRAVI AI
-
-AI chatbot project exploring intelligent conversations.
-
-**Focus:** AI · Chatbots
-
-<a href="https://github.com/lxpraveen/pravi-ai">EXPLORE PROJECT →</a>
+- ⚡ Passionate about Web Development
+- 💻 Building and experimenting with projects
+- 🧠 Learning new technologies every day
+- 🚀 Focused on continuous improvement
+- 🎯 Turning creative ideas into digital experiences
 
 </td>
-</tr>
-<tr>
-<td colspan="2">
+<td width="40%" align="center">
 
-### 🔹 CAMPUSNOTES
-
-An educational project concept for organizing and sharing academic notes.
-
-<a href="https://github.com/lxpraveen/CampusNotes">EXPLORE PROJECT →</a>
+<img src="https://skillicons.dev/icons?i=html,css,js,python,mysql,git,github,vscode&perline=2" />
 
 </td>
 </tr>
@@ -109,62 +57,119 @@ An educational project concept for organizing and sharing academic notes.
 
 ---
 
+<h2 align="center">◈ TECH ARSENAL ◈</h2>
+
 <div align="center">
 
-# 「 DEVELOPMENT ZONE 」
+### FRONTEND
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=2500&pause=1000&color=9D5CFF&center=true&vCenter=true&width=600&lines=INITIALIZING+NEW+IDEAS...;EXPLORING+ARTIFICIAL+INTELLIGENCE...;MASTERING+WEB+TECHNOLOGIES...;BUILDING+SOMETHING+EXTRAORDINARY..." />
+<img src="https://skillicons.dev/icons?i=html,css,js" />
 
-<br/>
+### PROGRAMMING & DATABASE
 
-| CURRENTLY EXPLORING | STATUS |
-|:---|:---|
-| Frontend Development | Learning |
-| Backend Technologies | Exploring |
-| Artificial Intelligence | Exploring |
-| Database Management | Practising |
-| Creative Web Design | Building |
+<img src="https://skillicons.dev/icons?i=python,mysql" />
+
+### DEVELOPMENT TOOLS
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode" />
 
 </div>
 
 ---
 
+<h2 align="center">◈ DIGITAL WORKSPACE ◈</h2>
+
 <div align="center">
 
-# 「 GITHUB CONTRIBUTIONS 」
+<table>
+<tr>
+<td align="center" width="50%">
 
-<img width="95%" src="https://ghchart.rshah.org/00E5FF/lxpraveen" alt="GitHub Contributions"/>
+### ⚡ PROJECTS
+
+Building practical projects and exploring new ideas.
+
+<a href="https://github.com/lxpraveen?tab=repositories">
+<img src="https://img.shields.io/badge/EXPLORE%20PROJECTS-00E5FF?style=for-the-badge&logo=github&logoColor=black"/>
+</a>
+
+</td>
+<td align="center" width="50%">
+
+### 🧪 DEVELOPMENT LAB
+
+Experimenting with frontend, programming and databases.
+
+<img src="https://img.shields.io/badge/STATUS-LEARNING%20%26%20BUILDING-8B5CF6?style=for-the-badge"/>
+
+</td>
+</tr>
+</table>
+
+</div>
+
+---
+
+<h2 align="center">◈ GITHUB ANALYTICS ◈</h2>
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=lxpraveen&show_icons=true&hide_border=true&bg_color=050816&title_color=00F5FF&icon_color=8B5CF6&text_color=FFFFFF&ring_color=00F5FF" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lxpraveen&layout=compact&hide_border=true&bg_color=050816&title_color=00F5FF&text_color=FFFFFF" />
 
 <br/><br/>
 
-<a href="https://github.com/lxpraveen?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE%20REPOSITORIES-7B2CFF?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<a href="https://github.com/lxpraveen?tab=stars">
-<img src="https://img.shields.io/badge/MY%20FAVOURITES-00BFFF?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+<img width="70%" src="https://streak-stats.demolab.com?user=lxpraveen&theme=transparent&hide_border=true&background=050816&ring=00F5FF&fire=8B5CF6&currStreakLabel=00F5FF&sideLabels=FFFFFF&dates=888888" />
 
 </div>
 
 ---
 
+<h2 align="center">◈ CONTRIBUTION MATRIX ◈</h2>
+
 <div align="center">
 
-# 「 CONNECT WITH ME 」
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=lxpraveen&bg_color=050816&color=00F5FF&line=8B5CF6&point=FFFFFF&area=true&hide_border=true&custom_title=DEVELOPMENT%20ACTIVITY" />
+
+</div>
+
+---
+
+<h2 align="center">◈ CURRENT EXPLORATION ◈</h2>
+
+<div align="center">
+
+| FIELD | FOCUS |
+|:---:|:---|
+| AI & Chatbots | Exploring intelligent applications |
+| Frontend | Creating modern web interfaces |
+| Backend | Learning server-side technologies |
+| Databases | Working with MySQL |
+| Creative Development | Building unique digital experiences |
+
+</div>
+
+---
+
+<h2 align="center">◈ CONNECT WITH ME ◈</h2>
+
+<div align="center">
 
 <a href="https://github.com/lxpraveen">
-<img src="https://img.shields.io/badge/GITHUB-0D1117?style=for-the-badge&logo=github&logoColor=00F5FF"/>
+<img src="https://img.shields.io/badge/GITHUB-00F5FF?style=for-the-badge&logo=github&logoColor=050816"/>
 </a>
 
 <a href="mailto:kingpraveen6589@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-0D1117?style=for-the-badge&logo=gmail&logoColor=FF00FF"/>
+<img src="https://img.shields.io/badge/EMAIL-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 <br/><br/>
 
-### ⚡ DREAM BIG. CODE SMART. BUILD INFINITY.
+### LET'S CREATE SOMETHING EXTRAORDINARY.
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00E5FF,50:7B2CFF,100:050014&height=120&section=footer&animation=twinkling"/>
+<sub>✦ DESIGNED WITH CURIOSITY · POWERED BY CREATIVITY · BUILT WITH CODE ✦</sub>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F5FF,50:8B5CF6,100:050816&height=120&section=footer" width="100%"/>
 
 </div>
