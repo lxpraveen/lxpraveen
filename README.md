@@ -154,27 +154,29 @@ Currently exploring:
 
 ---
 
-## 05 / GITHUB TELEMETRY
+## 05. GITHUB ANALYTICS
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=lxpraveen&show_icons=true&theme=tokyonight&hide_border=true&bg_color=09090f&title_color=00d9ff&icon_color=00d9ff" width="95%"/>
+<img src="https://github-readme-stats.vercel.app/api?username=lxpraveen&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF&text_color=E6EDF3" height="170" alt="GitHub Stats" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=lxpraveen&layout=compact&theme=tokyonight&hide_border=true&bg_color=09090f&title_color=00d9ff"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=lxpraveen&layout=compact&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=E6EDF3" height="170" alt="Top Languages" />
 
 </div>
 
----
-
-## 06 / CONTRIBUTION MATRIX
+## 06. CONTRIBUTION ACTIVITY
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=lxpraveen&bg_color=09090f&color=00d9ff&line=00d9ff&point=ffffff&area=true&hide_border=true" width="100%"/>
+<img src="https://ghchart.rshah.org/00D9FF/lxpraveen" alt="Praveen's GitHub Contribution Graph" width="100%" />
+
+<br/>
+
+<a href="https://github.com/lxpraveen">
+  View Full Contribution History →
+</a>
 
 </div>
-
----
 
 ## 07 / CONNECT
 
