@@ -74,107 +74,173 @@ I enjoy experimenting with code, building projects and exploring new technologie
 
 ---
 
+
 <h2 align="center">◈ FEATURED PROJECTS ◈</h2>
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/SELECTED_WORKS-FFC0CB?style=for-the-badge&labelColor=800000"/>
+<img src="https://img.shields.io/badge/SELECTED_WORKS-00F5FF?style=for-the-badge&labelColor=050816&logo=github&logoColor=00F5FF"/>
 
-</div>
+<br/><br/>
 
 <table>
 <tr>
-<td width="50%">
+<td width="50%" align="center">
 
 <a href="https://github.com/lxpraveen/Praveen-portfolio">
-
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=lxpraveen&repo=Praveen-portfolio&theme=transparent&hide_border=true&bg_color=050816&title_color=00F5FF&icon_color=8B5CF6&text_color=FFFFFF" width="100%"/>
-
+<img src="https://img.shields.io/badge/01-PORTFOLIO-00F5FF?style=for-the-badge&labelColor=050816"/>
 </a>
 
+<br/><br/>
+
+<b>PERSONAL PORTFOLIO</b>
+
+<sub>Creative personal portfolio website</sub>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/WEB-DEVELOPMENT-8B5CF6?style=flat-square"/>
+
 </td>
-<td width="50%">
+<td width="50%" align="center">
 
 <a href="https://github.com/lxpraveen/pravi-ai">
-
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=lxpraveen&repo=pravi-ai&theme=transparent&hide_border=true&bg_color=050816&title_color=00F5FF&icon_color=8B5CF6&text_color=FFFFFF" width="100%"/>
-
+<img src="https://img.shields.io/badge/02-PRAVI--AI-00F5FF?style=for-the-badge&labelColor=050816"/>
 </a>
+
+<br/><br/>
+
+<b>PRAVI AI</b>
+
+<sub>AI-powered application project</sub>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/AI-INNOVATION-8B5CF6?style=flat-square"/>
 
 </td>
 </tr>
 
 <tr>
-<td width="50%">
+<td width="50%" align="center">
 
 <a href="https://github.com/lxpraveen/job-application-tracker">
-
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=lxpraveen&repo=job-application-tracker&theme=transparent&hide_border=true&bg_color=050816&title_color=00F5FF&icon_color=8B5CF6&text_color=FFFFFF" width="100%"/>
-
+<img src="https://img.shields.io/badge/03-JOB_TRACKER-00F5FF?style=for-the-badge&labelColor=050816"/>
 </a>
 
+<br/><br/>
+
+<b>JOB APPLICATION TRACKER</b>
+
+<sub>Track and manage job applications</sub>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/PRODUCTIVITY-8B5CF6?style=flat-square"/>
+
 </td>
-<td width="50%">
+<td width="50%" align="center">
 
 <a href="https://github.com/lxpraveen/DIPAV-WEBSITE">
-
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=lxpraveen&repo=DIPAV-WEBSITE&theme=transparent&hide_border=true&bg_color=050816&title_color=00F5FF&icon_color=8B5CF6&text_color=FFFFFF" width="100%"/>
-
+<img src="https://img.shields.io/badge/04-DIPAV-00F5FF?style=for-the-badge&labelColor=050816"/>
 </a>
+
+<br/><br/>
+
+<b>DIPAV WEBSITE</b>
+
+<sub>Premium saree brand website</sub>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/BRANDING-8B5CF6?style=flat-square"/>
 
 </td>
 </tr>
 
 <tr>
-<td width="50%">
+<td width="50%" align="center">
 
 <a href="https://github.com/lxpraveen/CampusNotes">
-
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=lxpraveen&repo=CampusNotes&theme=transparent&hide_border=true&bg_color=050816&title_color=00F5FF&icon_color=8B5CF6&text_color=FFFFFF" width="100%"/>
-
+<img src="https://img.shields.io/badge/05-CAMPUS_NOTES-00F5FF?style=for-the-badge&labelColor=050816"/>
 </a>
+
+<br/><br/>
+
+<b>CAMPUS NOTES</b>
+
+<sub>Academic notes management project</sub>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/EDUCATION-8B5CF6?style=flat-square"/>
 
 </td>
-<td width="50%">
+<td width="50%" align="center">
 
 <a href="https://github.com/lxpraveen/mountain-climb">
-
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=lxpraveen&repo=mountain-climb&theme=transparent&hide_border=true&bg_color=050816&title_color=00F5FF&icon_color=8B5CF6&text_color=FFFFFF" width="100%"/>
-
+<img src="https://img.shields.io/badge/06-MOUNTAIN_CLIMB-00F5FF?style=for-the-badge&labelColor=050816"/>
 </a>
+
+<br/><br/>
+
+<b>MOUNTAIN CLIMB</b>
+
+<sub>Mountain climbing themed project</sub>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/CREATIVE-8B5CF6?style=flat-square"/>
 
 </td>
 </tr>
 
 <tr>
-<td width="50%">
+<td width="50%" align="center">
 
 <a href="https://github.com/lxpraveen/vgc-ai">
-
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=lxpraveen&repo=vgc-ai&theme=transparent&hide_border=true&bg_color=050816&title_color=00F5FF&icon_color=8B5CF6&text_color=FFFFFF" width="100%"/>
-
+<img src="https://img.shields.io/badge/07-VGC_AI-00F5FF?style=for-the-badge&labelColor=050816"/>
 </a>
+
+<br/><br/>
+
+<b>VGC AI</b>
+
+<sub>Artificial intelligence project</sub>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/ARTIFICIAL_INTELLIGENCE-8B5CF6?style=flat-square"/>
 
 </td>
-<td width="50%">
+<td width="50%" align="center">
 
 <a href="https://github.com/lxpraveen/careercraft">
-
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=lxpraveen&repo=careercraft&theme=transparent&hide_border=true&bg_color=050816&title_color=00F5FF&icon_color=8B5CF6&text_color=FFFFFF" width="100%"/>
-
+<img src="https://img.shields.io/badge/08-CAREERCRAFT-00F5FF?style=for-the-badge&labelColor=050816"/>
 </a>
+
+<br/><br/>
+
+<b>CAREERCRAFT</b>
+
+<sub>Career development platform project</sub>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/CAREER-8B5CF6?style=flat-square"/>
 
 </td>
 </tr>
 </table>
 
-<div align="center">
+<br/>
 
 <a href="https://github.com/lxpraveen?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE%20ALL%20PROJECTS-FFC0CB?style=for-the-badge&logo=github&logoColor=050816"/>
+<img src="https://img.shields.io/badge/EXPLORE_ALL_PROJECTS-050816?style=for-the-badge&logo=github&logoColor=00F5FF&labelColor=050816"/>
 </a>
 
 </div>
+
 
 ---
 
