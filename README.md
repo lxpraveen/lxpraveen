@@ -182,6 +182,14 @@ I enjoy experimenting with code, building projects and exploring new technologie
 
 <div align="center">
 
+<img width="49%" src="https://github-stats-extended.vercel.app/api?username=lxpraveen&show_icons=true&hide_border=true&bg_color=050816&title_color=00F5FF&icon_color=8B5CF6&text_color=FFFFFF&ring_color=00F5FF"/>
+
+<img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=lxpraveen&layout=compact&hide_border=true&bg_color=050816&title_color=00F5FF&text_color=FFFFFF"/>
+
+</div>
+
+<div align="center">
+
 <img width="49%" src="https://github-readme-stats.vercel.app/api?username=lxpraveen&show_icons=true&hide_border=true&bg_color=050816&title_color=00F5FF&icon_color=8B5CF6&text_color=FFFFFF&ring_color=00F5FF"/>
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lxpraveen&layout=compact&hide_border=true&bg_color=050816&title_color=00F5FF&text_color=FFFFFF"/>
