@@ -262,13 +262,19 @@ I enjoy experimenting with code, building projects and exploring new technologie
 
 ---
 
+
 <h2 align="center">◈ CONTRIBUTION MATRIX ◈</h2>
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=lxpraveen&bg_color=050816&color=00F5FF&line=8B5CF6&point=FFFFFF&area=true&hide_border=true&custom_title=DEVELOPMENT%20ACTIVITY"/>
+<img width="100%" src="https://ghchart.rshah.org/00F5FF/lxpraveen" alt="Praveen GitHub Contribution Graph"/>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/CONTRIBUTION-POWERED_BY_GITHUB-050816?style=for-the-badge&logo=github&logoColor=00F5FF"/>
 
 </div>
+
 
 ---
 
