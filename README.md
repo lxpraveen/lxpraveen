@@ -29,7 +29,7 @@
 
 <table align="center">
 <tr>
-<td width="65%">
+<td width="75%">
 
 ### Hey, I'm Praveen 👋
 
