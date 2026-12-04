@@ -76,7 +76,7 @@ I enjoy experimenting with code, building practical projects and exploring new t
 
 <h2 align="center">⌜ 𝓣𝓔𝓒𝓗 𝓐𝓡𝓢𝓔𝓝𝓐𝓛 ⌟</h2>
 
-<table width="100%">
+<table width="100%" align="center">
 <tr>
 <td width="33%" align="center">
 
