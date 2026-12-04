@@ -79,7 +79,7 @@ I enjoy experimenting with code, building projects and exploring new technologie
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/SELECTED_WORKS-00F5FF?style=for-the-badge&labelColor=050816&logo=github&logoColor=00F5FF"/>
+<img src="https://img.shields.io/badge/SELECTED_WORKS-FFC0CB?style=for-the-badge&labelColor=050816&logo=github&logoColor=00F5FF"/>
 
 <br/><br/>
 
@@ -88,7 +88,7 @@ I enjoy experimenting with code, building projects and exploring new technologie
 <td width="50%" align="center">
 
 <a href="https://github.com/lxpraveen/Praveen-portfolio">
-<img src="https://img.shields.io/badge/01-PORTFOLIO-00F5FF?style=for-the-badge&labelColor=050816"/>
+<img src="https://img.shields.io/badge/01-PORTFOLIO-FFC0CB?style=for-the-badge&labelColor=050816"/>
 </a>
 
 <br/><br/>
@@ -105,7 +105,7 @@ I enjoy experimenting with code, building projects and exploring new technologie
 <td width="50%" align="center">
 
 <a href="https://github.com/lxpraveen/pravi-ai">
-<img src="https://img.shields.io/badge/02-PRAVI--AI-00F5FF?style=for-the-badge&labelColor=050816"/>
+<img src="https://img.shields.io/badge/02-PRAVI--AI-FFC0CB?style=for-the-badge&labelColor=050816"/>
 </a>
 
 <br/><br/>
@@ -125,7 +125,7 @@ I enjoy experimenting with code, building projects and exploring new technologie
 <td width="50%" align="center">
 
 <a href="https://github.com/lxpraveen/job-application-tracker">
-<img src="https://img.shields.io/badge/03-JOB_TRACKER-00F5FF?style=for-the-badge&labelColor=050816"/>
+<img src="https://img.shields.io/badge/03-JOB_TRACKER-FFC0CB?style=for-the-badge&labelColor=050816"/>
 </a>
 
 <br/><br/>
@@ -142,7 +142,7 @@ I enjoy experimenting with code, building projects and exploring new technologie
 <td width="50%" align="center">
 
 <a href="https://github.com/lxpraveen/DIPAV-WEBSITE">
-<img src="https://img.shields.io/badge/04-DIPAV-00F5FF?style=for-the-badge&labelColor=050816"/>
+<img src="https://img.shields.io/badge/04-DIPAV-FFC0CB?style=for-the-badge&labelColor=050816"/>
 </a>
 
 <br/><br/>
@@ -162,7 +162,7 @@ I enjoy experimenting with code, building projects and exploring new technologie
 <td width="50%" align="center">
 
 <a href="https://github.com/lxpraveen/CampusNotes">
-<img src="https://img.shields.io/badge/05-CAMPUS_NOTES-00F5FF?style=for-the-badge&labelColor=050816"/>
+<img src="https://img.shields.io/badge/05-CAMPUS_NOTES-FFC0CB?style=for-the-badge&labelColor=050816"/>
 </a>
 
 <br/><br/>
@@ -179,7 +179,7 @@ I enjoy experimenting with code, building projects and exploring new technologie
 <td width="50%" align="center">
 
 <a href="https://github.com/lxpraveen/mountain-climb">
-<img src="https://img.shields.io/badge/06-MOUNTAIN_CLIMB-00F5FF?style=for-the-badge&labelColor=050816"/>
+<img src="https://img.shields.io/badge/06-MOUNTAIN_CLIMB-FFC0CB?style=for-the-badge&labelColor=050816"/>
 </a>
 
 <br/><br/>
@@ -199,7 +199,7 @@ I enjoy experimenting with code, building projects and exploring new technologie
 <td width="50%" align="center">
 
 <a href="https://github.com/lxpraveen/vgc-ai">
-<img src="https://img.shields.io/badge/07-VGC_AI-00F5FF?style=for-the-badge&labelColor=050816"/>
+<img src="https://img.shields.io/badge/07-VGC_AI-FFC0CB?style=for-the-badge&labelColor=050816"/>
 </a>
 
 <br/><br/>
@@ -216,7 +216,7 @@ I enjoy experimenting with code, building projects and exploring new technologie
 <td width="50%" align="center">
 
 <a href="https://github.com/lxpraveen/careercraft">
-<img src="https://img.shields.io/badge/08-CAREERCRAFT-00F5FF?style=for-the-badge&labelColor=050816"/>
+<img src="https://img.shields.io/badge/08-CAREERCRAFT-FFC0CB?style=for-the-badge&labelColor=050816"/>
 </a>
 
 <br/><br/>
