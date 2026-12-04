@@ -5,7 +5,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=250&color=0:050816,50:11113D,100:00E5FF&text=PRAVEEN.EXE&fontColor=00F5FF&fontSize=65&fontAlignY=45&animation=fadeIn&stroke=8B5CF6&strokeWidth=1" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&height=250&color=0:050816,50:11113D,100:00E5FF&text=PRAVEEN&fontColor=7FFD4&fontSize=65&fontAlignY=45&animation=fadeIn&stroke=8B5CF6&strokeWidth=1" width="100%"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=900&color=00F5FF&center=true&vCenter=true&width=650&lines=CREATIVE+DEVELOPER;WEB+DEVELOPMENT+ENTHUSIAST;CODE.+BUILD.+INNOVATE.+REPEAT.;TURNING+IDEAS+INTO+REALITY."/>
 
@@ -54,7 +54,7 @@ I enjoy experimenting with code, building projects and exploring new technologie
 
 ---
 
-<h2 align="center">◈ TECH ARSENAL ◈</h2>
+<h2 align="center">⌜ 𝓣𝓔𝓒𝓗 𝓐𝓡𝓢𝓔𝓝𝓐𝓛 ⌟</h2>
 
 <div align="center">
 
@@ -75,7 +75,7 @@ I enjoy experimenting with code, building projects and exploring new technologie
 ---
 
 
-<h2 align="center">◈ FEATURED PROJECTS ◈</h2>
+<h2 align="center">⌜ 𝓕𝓔𝓐𝓣𝓤𝓡𝓔𝓓 𝓟𝓡𝓞𝓙𝓔𝓒𝓣𝓢 ⌟</h2>
 
 <div align="center">
 
@@ -244,7 +244,7 @@ I enjoy experimenting with code, building projects and exploring new technologie
 
 ---
 
-<h2 align="center">◈ GITHUB ANALYTICS ◈</h2>
+<h2 align="center">⌜ 𝓖𝓘𝓣𝓗𝓤𝓑 𝓐𝓝𝓐𝓛𝓨𝓣𝓘𝓒𝓢 ⌟</h2>
 
 <div align="center">
 
@@ -263,7 +263,7 @@ I enjoy experimenting with code, building projects and exploring new technologie
 ---
 
 
-<h2 align="center">◈ CONTRIBUTION MATRIX ◈</h2>
+<h2 align="center">⌜ 𝓒𝓞𝓝𝓣𝓡𝓘𝓑𝓤𝓣𝓘𝓞𝓝 𝓜𝓐𝓣𝓡𝓘𝓧 ⌟</h2>
 
 <div align="center">
 
@@ -278,7 +278,7 @@ I enjoy experimenting with code, building projects and exploring new technologie
 
 ---
 
-<h2 align="center">◈ CURRENT EXPLORATION ◈</h2>
+<h2 align="center">⌜ 𝓒𝓤𝓡𝓡𝓔𝓝𝓣 𝓔𝓧𝓟𝓛𝓞𝓡𝓐𝓣𝓘𝓞𝓝 ⌟</h2>
 
 <div align="center">
 
@@ -298,7 +298,7 @@ I enjoy experimenting with code, building projects and exploring new technologie
 
 ---
 
-<h2 align="center">◈ CONNECT WITH ME ◈</h2>
+<h2 align="center">⌜ 𝓒𝓞𝓝𝓝𝓔𝓒𝓣 𝓦𝓘𝓣𝓗 𝓜𝓔 ⌟</h2>
 
 <div align="center">
 
