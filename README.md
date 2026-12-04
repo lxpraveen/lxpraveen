@@ -1,6 +1,6 @@
 
 <!-- ==========================================
-     PRAVEEN.EXE | NEON DEVELOPER PROFILE
+     PRAVEEN  | NEON DEVELOPER PROFILE
 =========================================== -->
 
 <div align="center">
