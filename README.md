@@ -385,16 +385,7 @@ I enjoy experimenting with code, building practical projects and exploring new t
 
 <table width="100%">
 <tr>
-<td width="50%" align="center">
 
-<img width="100%" src="https://github-readme-stats.vercel.app/api?username=lxpraveen&show_icons=true&hide_border=true&bg_color=11152D&title_color=00F5FF&icon_color=FF4FA3&text_color=FFFFFF&ring_color=FFD166"/>
-
-</td>
-<td width="50%" align="center">
-
-<img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lxpraveen&layout=compact&hide_border=true&bg_color=11152D&title_color=FF4FA3&text_color=FFFFFF"/>
-
-</td>
 </tr>
 </table>
 
@@ -405,16 +396,6 @@ I enjoy experimenting with code, building practical projects and exploring new t
 </div>
 
 ---
-
-<!-- ================= TROPHIES ================= -->
-
-<h2 align="center">🏆 𝓖𝓘𝓣𝓗𝓤𝓑 𝓣𝓡𝓞𝓟𝓗𝓨 𝓒𝓐𝓢𝓔</h2>
-
-<div align="center">
-
-<img width="100%" src="https://github-profile-trophy.vercel.app/?username=lxpraveen&theme=discord&no-frame=true&no-bg=true&margin-w=8&column=4"/>
-
-</div>
 
 ---
 
@@ -428,14 +409,6 @@ I enjoy experimenting with code, building practical projects and exploring new t
 
 <br/><br/>
 
-<!-- This snake image requires the GitHub Action provided below -->
-
-<img width="100%" src="https://raw.githubusercontent.com/lxpraveen/lxpraveen/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake"/>
-
-<br/>
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=lxpraveen&bg_color=11152D&color=00F5FF&line=FF4FA3&point=FFD166&area=true&area_color=7657FF&hide_border=true&custom_title=PRAVEEN%20DEVELOPMENT%20ACTIVITY"/>
-
 </div>
 
 ---
@@ -444,7 +417,7 @@ I enjoy experimenting with code, building practical projects and exploring new t
 
 <h2 align="center">🔮 𝓒𝓤𝓡𝓡𝓔𝓝𝓣 𝓔𝓧𝓟𝓛𝓞𝓡𝓐𝓣𝓘𝓞𝓝 🔮</h2>
 
-<table width="100%">
+<table width="100%" align="center">
 <tr>
 <td width="50%" align="center" valign="top">
 
@@ -499,7 +472,7 @@ I enjoy experimenting with code, building practical projects and exploring new t
 
 <h2 align="center">💫 𝓓𝓔𝓥𝓔𝓛𝓞𝓟𝓔𝓡 𝓜𝓘𝓝𝓓𝓢𝓔𝓣</h2>
 
-<table width="100%">
+<table width="100%" align="center">
 <tr>
 <td width="33%" align="center">
 
