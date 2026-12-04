@@ -78,7 +78,7 @@ I enjoy experimenting with code, building projects and exploring new technologie
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/SELECTED_WORKS-00F5FF?style=for-the-badge&labelColor=050816"/>
+<img src="https://img.shields.io/badge/SELECTED_WORKS-00F5FF?style=for-the-badge&labelColor=FFC0CB"/>
 
 </div>
 
