@@ -1,15 +1,19 @@
 
 <!-- ==========================================
-     PRAVEEN  | NEON DEVELOPER PROFILE
+     PRAVEEN | PREMIUM NEON DEVELOPER PROFILE V2
 =========================================== -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=250&color=0:050816,50:11113D,100:00E5FF&text=PRAVEEN&fontColor=7FFD4&fontSize=65&fontAlignY=45&animation=fadeIn&stroke=8B5CF6&strokeWidth=1" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&height=280&color=0:050816,30:101044,65:32136B,100:00F5FF&text=PRAVEEN&fontColor=00F5FF&fontSize=75&fontAlignY=43&animation=fadeIn&stroke=8B5CF6&strokeWidth=2" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=900&color=00F5FF&center=true&vCenter=true&width=650&lines=CREATIVE+DEVELOPER;WEB+DEVELOPMENT+ENTHUSIAST;CODE.+BUILD.+INNOVATE.+REPEAT.;TURNING+IDEAS+INTO+REALITY."/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=21&duration=2500&pause=800&color=00F5FF&center=true&vCenter=true&width=750&lines=CREATIVE+DEVELOPER;WEB+DEVELOPMENT+ENTHUSIAST;AI+%26+TECHNOLOGY+EXPLORER;CODE.+BUILD.+INNOVATE.+REPEAT."/>
 
 <br/>
+
+<img src="https://komarev.com/ghpvc/?username=lxpraveen&style=for-the-badge&color=8B5CF6&label=PROFILE+VIEWS"/>
+
+<br/><br/>
 
 <a href="https://github.com/lxpraveen">
 <img src="https://img.shields.io/badge/GITHUB-050816?style=for-the-badge&logo=github&logoColor=00F5FF"/>
@@ -27,21 +31,27 @@
 
 <h2 align="center">◈ 𝕋ℍ𝔼 𝔻𝔼𝕍𝔼𝕃𝕆ℙ𝔼ℝ 𝔹𝔼ℍ𝕀ℕ𝔻 𝕋ℍ𝔼 ℂ𝕆𝔻𝔼 ◈</h2>
 
-<table align="center">
+<div align="center">
+
+<table>
 <tr>
-<td width="75%">
+<td width="65%" valign="middle">
 
-### Hey, I'm Praveen 👋
+### 👋 Hey, I'm Praveen!
 
-A student passionate about technology, web development and creative digital experiences.
+**CREATIVE DEVELOPER | TECH ENTHUSIAST**
 
-I enjoy experimenting with code, building projects and exploring new technologies.
+I am a technology enthusiast passionate about web development, programming and building creative digital experiences.
 
-- ⚡ Passionate about Web Development
-- 💻 Building practical digital projects
-- 🧠 Learning new technologies every day
-- 🚀 Focused on continuous improvement
-- 🎯 Turning creative ideas into reality
+I believe in learning by building, experimenting with new technologies and transforming ideas into meaningful projects.
+
+<br/>
+
+- ⚡ Exploring modern web technologies
+- 💻 Developing practical applications
+- 🤖 Interested in AI-powered solutions
+- 🧠 Learning something new every day
+- 🚀 Building, experimenting and improving
 
 </td>
 <td width="35%" align="center">
@@ -52,34 +62,40 @@ I enjoy experimenting with code, building projects and exploring new technologie
 </tr>
 </table>
 
+</div>
+
 ---
 
 <h2 align="center">⌜ 𝓣𝓔𝓒𝓗 𝓐𝓡𝓢𝓔𝓝𝓐𝓛 ⌟</h2>
 
 <div align="center">
 
-### FRONTEND DEVELOPMENT
+### ◈ FRONTEND DEVELOPMENT ◈
 
 <img src="https://skillicons.dev/icons?i=html,css,js"/>
 
-### PROGRAMMING & DATABASE
+### ◈ PROGRAMMING & DATABASE ◈
 
 <img src="https://skillicons.dev/icons?i=python,mysql"/>
 
-### DEVELOPMENT TOOLS
+### ◈ DEVELOPMENT ENVIRONMENT ◈
 
 <img src="https://skillicons.dev/icons?i=git,github,vscode"/>
+
+<br/>
+
+<img src="https://img.shields.io/badge/TECHNOLOGY-EXPLORING-050816?style=for-the-badge&logo=probot&logoColor=00F5FF"/>
+<img src="https://img.shields.io/badge/MINDSET-ALWAYS_LEARNING-050816?style=for-the-badge&logo=brain&logoColor=8B5CF6"/>
 
 </div>
 
 ---
 
-
 <h2 align="center">⌜ 𝓕𝓔𝓐𝓣𝓤𝓡𝓔𝓓 𝓟𝓡𝓞𝓙𝓔𝓒𝓣𝓢 ⌟</h2>
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/SELECTED_WORKS-FFC0CB?style=for-the-badge&labelColor=050816&logo=github&logoColor=00F5FF"/>
+<img src="https://img.shields.io/badge/SELECTED_WORKS-8_PROJECTS-050816?style=for-the-badge&logo=github&logoColor=00F5FF"/>
 
 <br/><br/>
 
@@ -88,35 +104,23 @@ I enjoy experimenting with code, building projects and exploring new technologie
 <td width="50%" align="center">
 
 <a href="https://github.com/lxpraveen/Praveen-portfolio">
-<img src="https://img.shields.io/badge/01-PORTFOLIO-FFC0CB?style=for-the-badge&labelColor=050816"/>
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=lxpraveen&repo=Praveen-portfolio&theme=tokyonight&bg_color=050816&title_color=00F5FF&icon_color=8B5CF6&text_color=FFFFFF&border_color=8B5CF6" width="100%"/>
 </a>
 
-<br/><br/>
-
-<b>PERSONAL PORTFOLIO</b>
+**01 · PERSONAL PORTFOLIO**
 
 <sub>Creative personal portfolio website</sub>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/WEB-DEVELOPMENT-8B5CF6?style=flat-square"/>
 
 </td>
 <td width="50%" align="center">
 
 <a href="https://github.com/lxpraveen/pravi-ai">
-<img src="https://img.shields.io/badge/02-PRAVI--AI-FFC0CB?style=for-the-badge&labelColor=050816"/>
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=lxpraveen&repo=pravi-ai&theme=tokyonight&bg_color=050816&title_color=00F5FF&icon_color=8B5CF6&text_color=FFFFFF&border_color=8B5CF6" width="100%"/>
 </a>
 
-<br/><br/>
-
-<b>PRAVI AI</b>
+**02 · PRAVI AI**
 
 <sub>AI-powered application project</sub>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/AI-INNOVATION-8B5CF6?style=flat-square"/>
 
 </td>
 </tr>
@@ -125,35 +129,23 @@ I enjoy experimenting with code, building projects and exploring new technologie
 <td width="50%" align="center">
 
 <a href="https://github.com/lxpraveen/job-application-tracker">
-<img src="https://img.shields.io/badge/03-JOB_TRACKER-FFC0CB?style=for-the-badge&labelColor=050816"/>
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=lxpraveen&repo=job-application-tracker&theme=tokyonight&bg_color=050816&title_color=00F5FF&icon_color=8B5CF6&text_color=FFFFFF&border_color=8B5CF6" width="100%"/>
 </a>
 
-<br/><br/>
+**03 · JOB TRACKER**
 
-<b>JOB APPLICATION TRACKER</b>
-
-<sub>Track and manage job applications</sub>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/PRODUCTIVITY-8B5CF6?style=flat-square"/>
+<sub>Job application management system</sub>
 
 </td>
 <td width="50%" align="center">
 
 <a href="https://github.com/lxpraveen/DIPAV-WEBSITE">
-<img src="https://img.shields.io/badge/04-DIPAV-FFC0CB?style=for-the-badge&labelColor=050816"/>
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=lxpraveen&repo=DIPAV-WEBSITE&theme=tokyonight&bg_color=050816&title_color=00F5FF&icon_color=8B5CF6&text_color=FFFFFF&border_color=8B5CF6" width="100%"/>
 </a>
 
-<br/><br/>
-
-<b>DIPAV WEBSITE</b>
+**04 · DIPAV**
 
 <sub>Premium saree brand website</sub>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/BRANDING-8B5CF6?style=flat-square"/>
 
 </td>
 </tr>
@@ -162,35 +154,23 @@ I enjoy experimenting with code, building projects and exploring new technologie
 <td width="50%" align="center">
 
 <a href="https://github.com/lxpraveen/CampusNotes">
-<img src="https://img.shields.io/badge/05-CAMPUS_NOTES-FFC0CB?style=for-the-badge&labelColor=050816"/>
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=lxpraveen&repo=CampusNotes&theme=tokyonight&bg_color=050816&title_color=00F5FF&icon_color=8B5CF6&text_color=FFFFFF&border_color=8B5CF6" width="100%"/>
 </a>
 
-<br/><br/>
-
-<b>CAMPUS NOTES</b>
+**05 · CAMPUS NOTES**
 
 <sub>Academic notes management project</sub>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/EDUCATION-8B5CF6?style=flat-square"/>
 
 </td>
 <td width="50%" align="center">
 
 <a href="https://github.com/lxpraveen/mountain-climb">
-<img src="https://img.shields.io/badge/06-MOUNTAIN_CLIMB-FFC0CB?style=for-the-badge&labelColor=050816"/>
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=lxpraveen&repo=mountain-climb&theme=tokyonight&bg_color=050816&title_color=00F5FF&icon_color=8B5CF6&text_color=FFFFFF&border_color=8B5CF6" width="100%"/>
 </a>
 
-<br/><br/>
+**06 · MOUNTAIN CLIMB**
 
-<b>MOUNTAIN CLIMB</b>
-
-<sub>Mountain climbing themed project</sub>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/CREATIVE-8B5CF6?style=flat-square"/>
+<sub>Creative mountain climbing project</sub>
 
 </td>
 </tr>
@@ -199,35 +179,23 @@ I enjoy experimenting with code, building projects and exploring new technologie
 <td width="50%" align="center">
 
 <a href="https://github.com/lxpraveen/vgc-ai">
-<img src="https://img.shields.io/badge/07-VGC_AI-FFC0CB?style=for-the-badge&labelColor=050816"/>
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=lxpraveen&repo=vgc-ai&theme=tokyonight&bg_color=050816&title_color=00F5FF&icon_color=8B5CF6&text_color=FFFFFF&border_color=8B5CF6" width="100%"/>
 </a>
 
-<br/><br/>
-
-<b>VGC AI</b>
+**07 · VGC AI**
 
 <sub>Artificial intelligence project</sub>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/ARTIFICIAL_INTELLIGENCE-8B5CF6?style=flat-square"/>
 
 </td>
 <td width="50%" align="center">
 
 <a href="https://github.com/lxpraveen/careercraft">
-<img src="https://img.shields.io/badge/08-CAREERCRAFT-FFC0CB?style=for-the-badge&labelColor=050816"/>
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=lxpraveen&repo=careercraft&theme=tokyonight&bg_color=050816&title_color=00F5FF&icon_color=8B5CF6&text_color=FFFFFF&border_color=8B5CF6" width="100%"/>
 </a>
 
-<br/><br/>
+**08 · CAREERCRAFT**
 
-<b>CAREERCRAFT</b>
-
-<sub>Career development platform project</sub>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/CAREER-8B5CF6?style=flat-square"/>
+<sub>Career development platform</sub>
 
 </td>
 </tr>
@@ -236,11 +204,10 @@ I enjoy experimenting with code, building projects and exploring new technologie
 <br/>
 
 <a href="https://github.com/lxpraveen?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE_ALL_PROJECTS-050816?style=for-the-badge&logo=github&logoColor=00F5FF&labelColor=050816"/>
+<img src="https://img.shields.io/badge/EXPLORE_ALL_REPOSITORIES-050816?style=for-the-badge&logo=github&logoColor=00F5FF"/>
 </a>
 
 </div>
-
 
 ---
 
@@ -252,22 +219,33 @@ I enjoy experimenting with code, building projects and exploring new technologie
 
 <img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=lxpraveen&layout=compact&hide_border=true&bg_color=050816&title_color=00F5FF&text_color=FFFFFF"/>
 
-</div>
-
 <br/><br/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=lxpraveen&theme=transparent&hide_border=true&background=050816&ring=00F5FF&fire=8B5CF6&currStreakLabel=00F5FF&sideLabels=FFFFFF&dates=888888"/>
+<img width="75%" src="https://streak-stats.demolab.com?user=lxpraveen&theme=transparent&hide_border=true&background=050816&ring=00F5FF&fire=8B5CF6&currStreakLabel=00F5FF&sideLabels=FFFFFF&dates=888888"/>
 
 </div>
 
 ---
 
+<h2 align="center">⌜ 𝓖𝓘𝓣𝓗𝓤𝓑 𝓣𝓡𝓞𝓟𝓗𝓨 𝓒𝓐𝓢𝓔 ⌟</h2>
+
+<div align="center">
+
+<img width="95%" src="https://github-profile-trophy.vercel.app/?username=lxpraveen&theme=algolia&no-frame=true&no-bg=true&margin-w=10&column=4"/>
+
+</div>
+
+---
 
 <h2 align="center">⌜ 𝓒𝓞𝓝𝓣𝓡𝓘𝓑𝓤𝓣𝓘𝓞𝓝 𝓜𝓐𝓣𝓡𝓘𝓧 ⌟</h2>
 
 <div align="center">
 
-<img width="100%" src="https://ghchart.rshah.org/00F5FF/lxpraveen" alt="Praveen GitHub Contribution Graph"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=lxpraveen&bg_color=050816&color=00F5FF&line=8B5CF6&point=FFFFFF&area=true&area_color=8B5CF6&hide_border=true&custom_title=DEVELOPMENT%20ACTIVITY"/>
+
+<br/><br/>
+
+<img width="100%" src="https://ghchart.rshah.org/00F5FF/lxpraveen" alt="GitHub Contribution Graph"/>
 
 <br/><br/>
 
@@ -275,24 +253,80 @@ I enjoy experimenting with code, building projects and exploring new technologie
 
 </div>
 
-
 ---
 
 <h2 align="center">⌜ 𝓒𝓤𝓡𝓡𝓔𝓝𝓣 𝓔𝓧𝓟𝓛𝓞𝓡𝓐𝓣𝓘𝓞𝓝 ⌟</h2>
 
 <div align="center">
 
-| FIELD | FOCUS |
-|:---:|:---|
-| AI & Chatbots | Exploring intelligent applications |
-| Frontend | Creating modern web interfaces |
-| Backend | Learning server-side technologies |
-| Database | Working with MySQL |
-| Creative Development | Building unique experiences |
+<table width="100%">
+<tr>
+<th>DOMAIN</th>
+<th>CURRENT FOCUS</th>
+</tr>
+<tr>
+<td align="center">🤖 AI & CHATBOTS</td>
+<td>Exploring intelligent applications</td>
+</tr>
+<tr>
+<td align="center">🌐 FRONTEND</td>
+<td>Modern web interfaces</td>
+</tr>
+<tr>
+<td align="center">⚙️ BACKEND</td>
+<td>Server-side development</td>
+</tr>
+<tr>
+<td align="center">🗄️ DATABASE</td>
+<td>MySQL and data management</td>
+</tr>
+<tr>
+<td align="center">💡 CREATIVE TECH</td>
+<td>Building unique digital experiences</td>
+</tr>
+</table>
 
 <br/>
 
-<img src="https://img.shields.io/badge/STATUS-LEARNING%20%26%20BUILDING-8B5CF6?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/CURRENT_MODE-LEARNING_&_BUILDING-050816?style=for-the-badge&logo=rocket&logoColor=00F5FF"/>
+
+</div>
+
+---
+
+<h2 align="center">⌜ 𝓓𝓔𝓥𝓔𝓛𝓞𝓟𝓔𝓡 𝓜𝓘𝓝𝓓𝓢𝓔𝓣 ⌟</h2>
+
+<div align="center">
+
+<table>
+<tr>
+<td align="center" width="33%">
+
+### ⚡ EXPLORE
+
+<sub>Discover new technologies and ideas</sub>
+
+</td>
+<td align="center" width="33%">
+
+### 💻 CREATE
+
+<sub>Turn concepts into real projects</sub>
+
+</td>
+<td align="center" width="33%">
+
+### 🚀 EVOLVE
+
+<sub>Learn, improve and keep growing</sub>
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+### ◈ THINK BEYOND LIMITS. BUILD BEYOND EXPECTATIONS. ◈
 
 </div>
 
@@ -303,19 +337,27 @@ I enjoy experimenting with code, building projects and exploring new technologie
 <div align="center">
 
 <a href="https://github.com/lxpraveen">
-<img src="https://img.shields.io/badge/GITHUB-FFC0CB?style=for-the-badge&logo=github&logoColor=050816"/>
+<img src="https://img.shields.io/badge/GITHUB-050816?style=for-the-badge&logo=github&logoColor=00F5FF"/>
 </a>
 
 <a href="mailto:kingpraveen6589@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-8B5CF6?style=for-the-badge&logo=gmail&logoColor=FFFFFF"/>
+<img src="https://img.shields.io/badge/EMAIL-050816?style=for-the-badge&logo=gmail&logoColor=EA4335"/>
 </a>
 
 <br/><br/>
 
 ### ◈ 𝕃𝔼𝕋'𝕊 ℂℝ𝔼𝔸𝕋𝔼 𝕊𝕆𝕄𝔼𝕋ℍ𝕀ℕ𝔾 𝔼𝕏𝕋ℝ𝔸𝕆ℝ𝔻𝕀ℕ𝔸ℝ𝕐 ◈
 
-<sub>✦ DESIGNED WITH CURIOSITY · POWERED BY CREATIVITY · BUILT WITH CODE ✦</sub>
+<br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F5FF,50:8B5CF6,100:050816&height=120&section=footer" width="100%"/>
+<sub>✦ DESIGNED WITH CURIOSITY</sub>
+
+<sub>✦ POWERED BY CREATIVITY</sub>
+
+<sub>✦ BUILT WITH CODE</sub>
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F5FF,40:8B5CF6,100:050816&height=160&section=footer&animation=fadeIn" width="100%"/>
 
 </div>
