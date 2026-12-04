@@ -303,7 +303,7 @@ I enjoy experimenting with code, building projects and exploring new technologie
 <div align="center">
 
 <a href="https://github.com/lxpraveen">
-<img src="https://img.shields.io/badge/GITHUB-00F5FF?style=for-the-badge&logo=github&logoColor=050816"/>
+<img src="https://img.shields.io/badge/GITHUB-FFC0CB?style=for-the-badge&logo=github&logoColor=050816"/>
 </a>
 
 <a href="mailto:kingpraveen6589@gmail.com">
