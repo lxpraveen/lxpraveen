@@ -27,7 +27,7 @@
 
 <h2 align="center">◈ 𝕋ℍ𝔼 𝔻𝔼𝕍𝔼𝕃𝕆ℙ𝔼ℝ 𝔹𝔼ℍ𝕀ℕ𝔻 𝕋ℍ𝔼 ℂ𝕆𝔻𝔼 ◈</h2>
 
-<table>
+<table align="center">
 <tr>
 <td width="65%">
 
